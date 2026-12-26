@@ -10,7 +10,7 @@ COPY . .
 RUN npm run build
 
 # ---------- Étape 2 : nginx sert les fichiers statiques ----------
-FROM nginx:1.27-alpine AS runtime
+FROM nginx:stable-alpine AS runtime
 
 # Le port d'écoute interne est configurable (variable PORT). Le modèle est rendu
 # par le script d'entrée de l'image nginx officielle (envsubst) au démarrage.
